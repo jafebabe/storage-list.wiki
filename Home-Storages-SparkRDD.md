@@ -5,6 +5,7 @@ like MapReduce. RDD is motivated by iterative computation and interactive data m
 To provide fault tolerance, RDD is highly restricted form of shared memory. RDD is ready only can only be generated from other RDD through bulk operations. 
 
 **Fault Tolerance**
+
 RDD uses 'log' to keep the updates that the system has been taken.  Operations on RDD is well defined (like map, filter) which is so called 'transforms'.  So by remembering the transforms and the data set that used to build the RDD, failed/lost partition can be recovered.
 
 ### RDD Data Model
