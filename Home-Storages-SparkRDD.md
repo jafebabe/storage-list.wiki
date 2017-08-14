@@ -11,6 +11,11 @@ RDD uses 'log' to keep the updates that the system has been taken.  Operations o
 ### RDD Data Model
 
 ### RDD Implementation in Spark
-In Spark, RDDs are represented by Objects and transformations are invoked on these objects. RDDs are lazily evaluated and can be cached and partitioned by users.
+In Spark, RDDs are represented by Objects and transformations are invoked on these objects. RDDs are lazily evaluated and can be cached and partitioned by users. RDDs can be cached either in memory or spilled to disk. 
+
+* Partitioning
+  RDDs allow users to optionally arrange the partition order by a certain key in the record.
+
+* 
 
 ### Reference
