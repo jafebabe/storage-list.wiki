@@ -15,8 +15,9 @@ In Spark, RDDs are represented by Objects and transformations are invoked on the
 
 * Partitioning
 
-  RDDs allow users to optionally arrange the partition order by a certain key in the record.
-
+** RDDs allow users to optionally arrange the partition order by a certain key in the record. RDD currently support HashKey and RangeKey partitioning.
+** Consistent Partition
+ (?) 
 * 
 
 ### Reference
