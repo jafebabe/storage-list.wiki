@@ -20,6 +20,6 @@ In Spark, RDDs are represented by Objects and transformations are invoked on the
 > Consistent Partition
  (?) 
 
-* 
+* RDD vs Distributed Shared Memory 
 
 ### Reference
