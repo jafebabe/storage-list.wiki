@@ -23,3 +23,14 @@ In Spark, RDDs are represented by Objects and transformations are invoked on the
 * RDD vs Distributed Shared Memory 
 
 ### Reference
+
+### worklog
+#### debug Spark
+- see https://github.com/apache/spark/tree/branch-2.0
+* pull spark and unzip
+* build spark by following command
+ `build/mvn -DskipTests clean package`
+* start spark from shell
+ `./bin/spark-shell` 
+ 
+
